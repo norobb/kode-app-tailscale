@@ -1,0 +1,11 @@
+dependencies:
+  kodediy/kode:
+    git: https://github.com/kodediy/kode-sdk.git
+    path: components/kode
+    version: v0.1.1
+  kodediy/kode_screen:
+    git: https://github.com/kodediy/kode-sdk.git
+    path: components/kode_screen
+    version: v0.1.1
+  camm2325/microlink: "2.3.0"
+  espressif/qrcode: "^0.2.0"
